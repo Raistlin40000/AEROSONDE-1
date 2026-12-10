@@ -1,8 +1,12 @@
-#GRUPO:12 AEROSONDE-1 TEMA 7 
-Pablo Rodríguez
-Teresa Peso
-Alejandro Roig
-A continuación, queda explicado tanto los requerimientos como la organización externa e interna del proyecto.
+# GRUPO 12 · AEROSONDE-1 · TEMA 7
+
+- Pablo Rodríguez
+- Teresa Peso
+- Alejandro Roig
+
+A continuación, quedan explicados tanto los requerimientos como la organización externa e interna del proyecto.
+
+```
 tema7/
 ├─ datos/            datos del enunciado y modelos físicos (sin métodos numéricos)
 ├─ matematicas/
